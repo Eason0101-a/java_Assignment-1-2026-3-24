@@ -14,7 +14,7 @@ Implementation and Analysis of Pineapple Counting Algorithm based on Java
 2. 0001.jpg：範例輸入影像。
 3. result.jpg：程式輸出之標記結果影像（紅色圓圈與中心點）。
 4. 執行結果.png：作業執行結果截圖。
-5. lecture3.txt：課堂作業說明文字稿。
+
 
 ## 已實作流程
 本專案在單一檔案中完成以下流程：
