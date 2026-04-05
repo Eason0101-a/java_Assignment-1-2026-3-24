@@ -81,12 +81,10 @@ Result image saved to: C:\Users\user\OneDrive\Desktop\JAVA ALL Assignment\java_A
 - 程式會輸出 `result.jpg`，以紅色圓圈標示每個偵測中心。
 - 可搭配 `執行結果.png` 進行報告展示。
 
-若在 GitHub 檢視，可直接嵌入圖片：
+在 GitHub 檢視時，以下圖片會直接顯示：
 
-```markdown
-![Detection Result](result.jpg)
-![Run Screenshot](執行結果.png)
-```
+![鳳梨偵測結果](result.jpg)
+![程式執行截圖](執行結果.png)
 
 ## 可調參數與建議
 1. thresholdMultiplier（目前 1.20）
